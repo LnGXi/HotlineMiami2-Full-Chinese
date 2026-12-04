@@ -1,0 +1,26 @@
+Open-Source Font Licenses & Attributions
+========================================
+
+All Chinese glyphs included in HotlineMiami2_FullCN.patchwad are rasterized
+exclusively from open-source fonts licensed under the SIL Open Font License 1.1:
+
+1. Noto Sans CJK SC (Noto Sans SC / Noto Sans SC Black)
+   Copyright 2014-2024 Adobe & Google LLC.
+   License: SIL Open Font License 1.1 (https://scripts.sil.org/OFL)
+
+2. Noto Serif CJK SC (Noto Serif SC Black)
+   Copyright 2017-2024 Adobe & Google LLC.
+   License: SIL Open Font License 1.1 (https://scripts.sil.org/OFL)
+
+3. Sarasa Gothic (Sarasa Fixed SC SemiBold)
+   Copyright 2015-2024 Belleve Invis (be5invis).
+   License: SIL Open Font License 1.1 (https://scripts.sil.org/OFL)
+
+------------------------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 (Summary)
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the conditions of the SIL Open Font License 1.1:
+https://openfontlicense.org/open-font-license-official-text/
