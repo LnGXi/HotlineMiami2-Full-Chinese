@@ -5,7 +5,8 @@
 
 ## 📦 下载方式 / Download
 
-👉 **前往 [Releases 页面（v1.0）](https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases/latest) 直接下载 `HotlineMiami2_FullCN_v1.0.zip`（仅 3.76 MB，免登录直链）**
+- 👉 **GitHub Releases（免登录直链，3.76 MB）**：[下载 `HotlineMiami2_FullCN_v1.0.zip`](https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases/latest)
+- 👉 **Nexus Mods 官方发布页（Mod #25）**：[Full Simplified Chinese Localization on Nexus Mods](https://www.nexusmods.com/hotlinemiami2wrongnumber/mods/25)
 
 ---
 
@@ -28,7 +29,7 @@
 ## 🛠️ 安装方法 / Installation
 
 ### Windows — 一键安装（推荐）
-1. 从 [Releases](https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases/latest) 下载并**完整解压** `HotlineMiami2_FullCN_v1.0.zip`。
+1. 从 [GitHub Releases](https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases/latest) 或 [Nexus Mods](https://www.nexusmods.com/hotlinemiami2wrongnumber/mods/25) 下载并**完整解压** `HotlineMiami2_FullCN_v1.0.zip`。
 2. 双击运行 **`一键安装_Install.bat`**（自动读取 Windows 注册表真实“文档”路径，解决文档被挪到 D 盘 / OneDrive / `Documents\文档` 找不到目录的问题，并自动备份冲突的旧版 `conversationST.patchwad`）。
 3. 结尾提示是否同时汉化 29 条成就达成要求时，输入 **`Y`** 并回车即可一并完成（不改成就名称，自动备份原版程序）。
 4. 启动游戏，语言保持默认的 **English** 即可生效！
