@@ -3,10 +3,11 @@
 
 > **100% 独立原创重译 · 全界面 + 全剧情 + 29 条成就达成要求 · 49 套 SIL OFL 开源锐利像素字库 · 纯 `.patchwad` 兼容 Steam 最新版与成就**
 
-## 📦 下载方式 / Download
+## 📦 下载与发布页 / Download & Community Links
 
 - 👉 **GitHub Releases（免登录直链，3.76 MB）**：[下载 `HotlineMiami2_FullCN_v1.0.zip`](https://github.com/LnGXi/HotlineMiami2-Full-Chinese/releases/latest)
 - 👉 **Nexus Mods 官方发布页（Mod #25）**：[Full Simplified Chinese Localization on Nexus Mods](https://www.nexusmods.com/hotlinemiami2wrongnumber/mods/25)
+- 👉 **Steam 社区指南（安装教程与讨论）**：[《迈阿密热线2：空号》完整简体中文汉化 MOD v1.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3850617016)
 
 ---
 
